@@ -1,0 +1,23 @@
+{
+  "clock": "14:30",
+  "codex": {
+    "five_hours": {
+      "remaining_percent": 72,
+      "reset_after_seconds": 8280
+    },
+    "weekly": {
+      "remaining_percent": 46,
+      "reset_after_seconds": 302400
+    }
+  },
+  "minimax": {
+    "five_hours": {
+      "remaining_percent": 88,
+      "reset_after_seconds": 14700
+    },
+    "weekly": {
+      "remaining_percent": 65,
+      "reset_after_seconds": 460800
+    }
+  }
+}

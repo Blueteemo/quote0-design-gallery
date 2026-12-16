@@ -18,6 +18,14 @@
 
 [原尺寸 PNG](designs/divergence-meter/quote0.png) ｜ [编辑与复现](designs/divergence-meter/README.md)
 
+## 舞萌 DX 服务器状态卡
+
+![舞萌 DX 状态卡预览：总体状态和六项延迟](designs/maimai-status/preview-3x.png)
+
+一眼看服务器总体状态和六项服务延迟。图中读数为示例。
+
+[原尺寸 PNG](designs/maimai-status/quote0.png) ｜ [编辑与复现](designs/maimai-status/README.md)
+
 ## 关于合集
 
 这里只收录设计与离线出图文件，不含实时账户数据、自动推送或设备配置。各作品页标有参考来源及素材授权。

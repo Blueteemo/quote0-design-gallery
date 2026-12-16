@@ -7,10 +7,16 @@
 ## 编辑与复现
 
 1. 使用 Node.js 22 或更高版本，不需要安装依赖。
-2. 用 `node example.mjs` 生成原尺寸的 1 位黑白 PNG。
+2. 用 `node example.mjs` 生成两张原尺寸的 1 位黑白 PNG：`quote0.png`（正常封面）和 `quote0-abnormal.png`（异常样例）。
 3. 修改 [example.mjs](example.mjs) 可换示例数据；修改 [renderer.mjs](renderer.mjs) 可调布局、图标、字距和点阵。要做放大预览，请用最近邻缩放，避免把像素边缘变糊。
 
 [下载原尺寸 PNG](quote0.png)
+
+## 正常与异常对照
+
+[查看完整定稿对照（3×）](final-comparison.png) ｜ [下载异常原尺寸 PNG](quote0-abnormal.png)
+
+对照图采用固定模拟数据。异常标签黑底向下多留 1 像素，避免白字底笔贴边；正常布局不变。
 
 ## 来源与授权
 

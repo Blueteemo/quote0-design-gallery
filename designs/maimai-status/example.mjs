@@ -12,3 +12,16 @@ const sample = {
 };
 await writeFile(new URL('quote0.png', import.meta.url),
                 await renderMaimai(sample, new Date(timestamp)));
+
+// 旧定稿对照图下半部：固定模拟异常，不请求网络。
+const abnormalTime = '2026-12-16T01:30:00Z';
+const latencies = [42, 38, 45, 51, 60, 62];
+const abnormal = {
+  timestamp: abnormalTime, verdict: 'degraded', latency: { current_ms: 186 },
+  services: sample.services.map(({ key }, index) => ({
+    key, latency: latencies[index],
+    state: key === 'aime' ? 'degraded' : key === 'qr' ? 'down' : 'ok',
+  })),
+};
+await writeFile(new URL('quote0-abnormal.png', import.meta.url),
+                await renderMaimai(abnormal, new Date(abnormalTime)));

@@ -198,7 +198,7 @@ function maiPixels(payload, currentDate) {
     const probe = services.get(MAI_KEYS[i]), ms = maiLatency(probe.latency);
     if (probe.state !== "ok") {
       const badge = maiShape(MAI_STATE[probe.state]);
-      maiRect(frame, x, y + 13, x + badge.w + 7, y + 24);
+      maiRect(frame, x, y + 13, x + badge.w + 7, y + 25);
       maiPix(frame, x + 4, y + 19, badge, {center: true, color: 1});
     } else if (ms !== null) {
       const num = maiNumber(ms), unit = maiShape("ms");
